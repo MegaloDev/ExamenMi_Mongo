@@ -1,0 +1,20 @@
+node_modules/
+.env
+dist/
+.DS_Store
+sauvegarde/dump_*/
+*.log
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Dépendances
+node_modules/
+dist/
+coverage/
+
+# Sauvegardes et fichiers temporaires
+*.log
+.DS_Store
